@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Run App') {
             steps {
-                bat 'python app.py'
+                bat 'py app.py'
             }
         }
 
